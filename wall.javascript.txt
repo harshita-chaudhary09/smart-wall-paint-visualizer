@@ -1,0 +1,14 @@
+const wall = document.getElementById("wall");
+const colors = document.querySelectorAll(".color");
+
+colors.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        const color = button.dataset.color;
+
+        wall.style.background = color;
+
+    });
+
+});
