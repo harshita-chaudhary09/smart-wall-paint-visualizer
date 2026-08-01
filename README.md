@@ -1,15 +1,22 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wall Paint Visualizer</title>
-    <link rel="">
+    <link rel="stylesheet" href="C:\Users\Harshita Chaudhary\OneDrive\Desktop\small wall.css">
 </head>
 <body>
 
 <div class="container">
     <h1>Wall Paint Visualizer</h1>
+
+    <div class="room">
+        <div id="wall"></div>
+
+        <div class="floor"></div>
+    </div>
+
 
     <div class="room">
         <div id="wall"></div>
@@ -31,7 +38,6 @@
     </div>
 
 </div>
-
-<script src="</script>
+<script src="C:\Users\Harshita Chaudhary\OneDrive\Desktop\wall.javascript.txt"></script>
 </body>
 </html>
